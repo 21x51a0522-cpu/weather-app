@@ -1,0 +1,30 @@
+body{
+    background: linear-gradient(to right,#0f172a,#1e293b);
+    min-height: 100vh;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.glass-card{
+    background: rgba(255,255,255,0.08);
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+}
+
+#spinner-box{
+    display: none;
+}
+
+.forecast-box img{
+    width: 45px;
+}
+
+.city-temp{
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.side-panel{
+    min-height: 100%;
+}
